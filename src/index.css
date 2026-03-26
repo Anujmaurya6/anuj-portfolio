@@ -1,0 +1,12 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+}
+
+body {
+  background-color: #09090b; /* zinc-950 */
+}

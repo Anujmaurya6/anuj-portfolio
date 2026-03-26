@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 80" fill="none" role="img" aria-label="ANUJ Logo">
+  <text x="25" y="50" font-family="Arial, sans-serif" font-weight="bold" font-size="45" fill="white">ANUJ</text>
+  <circle cx="25" cy="70" r="4" fill="#0ea5e9"/>
+  <path d="M35 70H160" stroke="#0ea5e9" stroke-width="4" stroke-linecap="round"/>
+</svg>
